@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>منال الجعفري، الملف المهني</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fafaf7;--ink:#073e46;--soft:#24464c;--mute:#5f7579;--line:#cfd9d8;--y:#ffb500;--call:#e5edeb;--disp:'Amiri',serif;--body:'Noto Sans Arabic',system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 var(--body);overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:30}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--disp);font-weight:700;line-height:1.35;margin:0;word-spacing:-.03em}
+p{margin:0}
+.band{padding-block:clamp(48px,6.5vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin-inline:auto}
+.strip{height:10px;background:linear-gradient(270deg,var(--ink) 82%,var(--y) 82%)}
+
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));transition:box-shadow .3s}
+nav.top.sc{box-shadow:0 10px 28px -16px rgba(7,62,70,.45)}
+nav.top .wrap{display:flex;align-items:center;gap:14px;height:62px}
+nav.top b{font-family:var(--disp);font-size:23px;flex:none}
+.links{display:flex;gap:2px;flex:1;overflow-x:auto;scrollbar-width:none;position:relative;isolation:isolate}
+.links a{position:relative;z-index:1;text-decoration:none;color:var(--mute);padding:7px 12px;border-radius:6px;font-size:14.5px;white-space:nowrap;flex:none;transition:color .3s}
+.links a.on{color:#fff}
+.pill{position:absolute;top:50%;height:36px;margin-top:-18px;border-radius:6px;background:var(--ink);z-index:0;right:0;width:0;opacity:0;transition:transform .45s var(--ease),width .45s var(--ease),opacity .3s}
+.pill::after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--y);border-radius:0 0 6px 6px}
+.prog{position:absolute;inset-inline:0;bottom:-1px;height:3px;background:var(--y);transform-origin:right;transform:scaleX(var(--sp,0))}
+.wa{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:6px 16px;border-radius:6px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:14px;transition:transform .25s var(--ease)}
+.wa:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1.5px solid var(--ink);padding-bottom:12px;margin-bottom:36px}
+.hd b{font-family:var(--disp);font-size:22px}
+.hd span{color:var(--mute);font-size:15px}
+.hd em{font-style:normal;font-weight:700;color:var(--y);font-size:15px;margin-inline-start:10px}
+.ttl{font-size:clamp(36px,5vw,56px)}
+.q{font-family:var(--disp);font-size:clamp(20px,2.2vw,25px);margin-top:8px;color:var(--soft)}
+.mk{display:flex;align-items:center;gap:12px;font-size:clamp(22px,2.4vw,27px);margin:34px 0 10px}
+.mk::before{content:"";width:9px;height:28px;background:var(--y);flex:none}
+.txt{color:var(--soft);max-width:44em}
+.call{background:var(--call);border-inline-start:6px solid var(--y);padding:20px 24px;font-family:var(--disp);font-size:clamp(20px,2vw,23px);line-height:1.7;margin-top:34px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.num{display:grid;place-items:center;width:52px;height:40px;background:var(--ink);color:var(--y);font:700 17px var(--body);direction:ltr;flex:none}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,64px);align-items:center;padding-top:clamp(36px,5vw,72px)}
+.hero .lab{display:flex;justify-content:space-between;border-bottom:1.5px solid var(--ink);padding-bottom:12px;font-family:var(--disp);font-size:21px}
+.hero .lab em{font:700 16px var(--body);font-style:normal}
+.hero .yb{width:118px;height:7px;background:var(--y);margin:44px 0 18px;transform-origin:right;animation:grow .9s .2s var(--ease) both}
+.hero h1{font-size:clamp(60px,9vw,118px);line-height:1.15}
+.hero .role{font-family:var(--disp);font-size:clamp(30px,4vw,46px);line-height:1.35;margin-top:14px}
+.hero .sub{font-size:clamp(18px,1.8vw,21px);color:var(--soft);margin-top:16px}
+.hero .base{margin-top:44px;border-top:1.5px solid var(--line);position:relative;padding-top:18px;font-family:var(--disp);font-size:clamp(22px,2.4vw,28px)}
+.hero .base::before{content:"";position:absolute;top:-1.5px;right:0;width:26%;height:4px;background:var(--y);transform-origin:right;animation:grow 1s .6s var(--ease) both}
+.hero .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:22px;background:var(--ink);color:#fff;padding:14px 20px;font-size:15.5px}
+.hero .meta b{color:var(--y);direction:ltr}
+.exp{text-align:center}
+.exp b{display:inline-block;font:700 clamp(110px,15vw,200px)/.95 var(--body);letter-spacing:-.05em;direction:ltr;position:relative;padding-bottom:10px}
+.exp b::after{content:"";position:absolute;inset:auto 0 0;height:12px;background:var(--y);transform:scaleX(0);transform-origin:right;transition:transform 1.1s .3s var(--ease)}
+.exp.in b::after{transform:scaleX(1)}
+.exp span{display:block;font-family:var(--disp);font-size:clamp(28px,3.2vw,40px);margin-top:14px}
+@keyframes grow{from{transform:scaleX(0)}}
+
+.list{border-top:1px solid var(--line);margin-top:30px}
+.list>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.list h4{font-size:clamp(22px,2.3vw,26px)}
+.list p{grid-column:1;color:var(--soft)}
+.list .num{grid-row:1/3;grid-column:2}
+.list.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border:0}
+.list.cards>div{display:block;border:1px solid var(--line);background:#fff;padding:24px;transition:transform .35s var(--ease),box-shadow .35s}
+.list.cards>div:hover{transform:translateY(-5px);box-shadow:0 24px 40px -26px rgba(7,62,70,.5)}
+.list.cards .num{margin-bottom:16px}
+.list.cards p{margin-top:6px}
+
+.job{border-top:1.5px solid var(--ink);padding-top:26px;margin-top:40px}
+.job .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline}
+.job h3{font-size:clamp(30px,3.6vw,42px)}
+.job .role{font-family:var(--disp);font-size:clamp(21px,2.2vw,25px)}
+.job .when{color:var(--mute);font-size:15.5px}
+.jobs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:10px}
+.jobs>div{background:#fff;border:1px solid var(--line);padding:26px;position:relative;overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s}
+.jobs>div::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--y);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.jobs>div:hover{transform:translateY(-5px);box-shadow:0 24px 40px -26px rgba(7,62,70,.5)}
+.jobs>div:hover::before{transform:scaleX(1)}
+.jobs h4{display:flex;align-items:center;gap:12px;font-size:clamp(22px,2.3vw,26px)}
+.jobs h4::before{content:"";width:8px;height:26px;background:var(--y);flex:none}
+.jobs .r{font-family:var(--disp);font-size:21px;margin-top:10px}
+.jobs .w{color:var(--mute);font-size:15px}
+.jobs p.d{color:var(--soft);margin-top:12px}
+
+.tl{position:relative;margin-top:10px}
+.tl::before,.tl::after{content:"";position:absolute;left:25px;top:24px;bottom:24px;width:3px;background:var(--line)}
+.tl::after{background:var(--y);transform-origin:top;transform:scaleY(var(--tp,0))}
+.tl>div{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:24px;padding:24px 0;border-top:1px solid var(--line);position:relative}
+.tl>div:first-child{border-top:1.5px solid var(--ink)}
+.tl h4{font-size:clamp(22px,2.3vw,26px)}
+.tl p{color:var(--soft)}
+.tl .yr{grid-row:1/3;grid-column:2;justify-self:end;align-self:start;position:relative;z-index:1;background:var(--ink);color:var(--y);font:700 16px var(--body);direction:ltr;padding:6px 0;width:120px;text-align:center;transition:background .4s,color .4s}
+.tl>div.lit .yr{background:var(--y);color:var(--ink)}
+.tl>div>*:not(.yr){grid-column:1}
+
+.shots{display:block;margin-top:28px;border-radius:6px;overflow:hidden;box-shadow:0 24px 44px -28px rgba(7,62,70,.55);transition:transform .5s var(--ease)}
+.shots:hover{transform:scale(1.012)}
+.shots img{display:block;width:100%}
+.boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:6px}
+.boxes div{background:var(--ink);color:#fff;padding:22px 26px}
+.boxes b{display:block;color:var(--y);font:700 clamp(44px,5.6vw,64px)/1.1 var(--body);direction:ltr;text-align:right;font-variant-numeric:tabular-nums}
+.boxes span{font-size:16px}
+.split{margin-top:20px}
+.split .bar{display:flex;height:42px;overflow:hidden;background:var(--call)}
+.split .bar i{display:grid;place-items:center;font:700 15px var(--body);font-style:normal;color:#fff;background:var(--ink);width:0;transition:width 1.3s var(--ease)}
+.split .bar i+i{background:var(--y);color:var(--ink);transition-delay:.25s}
+.split.in .bar i:first-child{width:74.81%}.split.in .bar i+i{width:25.19%}
+.split .lg{display:flex;justify-content:space-between;font-size:14.5px;color:var(--mute);margin-top:8px}
+.more{display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-family:var(--disp);font-size:22px;text-decoration:none;border-bottom:2px solid var(--y);padding-bottom:2px;transition:gap .3s var(--ease)}
+.more:hover{gap:16px}
+.more span{font:700 16px var(--body);direction:ltr}
+
+.contact .box{background:var(--ink);color:#fff;padding:30px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px;margin-top:40px;position:relative;overflow:hidden}
+.contact .box::before{content:"";position:absolute;inset:0 auto 0 0;width:8px;background:var(--y)}
+.contact .box h3{font-size:clamp(30px,3.4vw,40px)}
+.contact .box p{font-family:var(--disp);font-size:21px;margin-top:6px}
+.contact .box a{color:var(--y);font:700 clamp(30px,4vw,44px)/1 var(--body);direction:ltr;text-decoration:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{border:1.5px solid var(--ink);padding:5px 14px;font-weight:500;font-size:15px;transition:background .25s,color .25s}
+.chips span:hover{background:var(--ink);color:#fff}
+.loc{color:var(--mute);margin-top:16px}
+footer{background:var(--ink);color:#fff;display:flex;justify-content:space-between;gap:12px;padding-block:18px!important;font-size:15px}
+footer b{font-family:var(--disp);font-size:20px;font-weight:700}
+footer span{color:var(--y)}
+
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.hero .t>*{animation:up .9s var(--ease) both}
+.hero .t>*:nth-child(3){animation-delay:.08s}.hero .t>*:nth-child(4){animation-delay:.16s}.hero .t>*:nth-child(5){animation-delay:.24s}.hero .t>*:nth-child(6){animation-delay:.32s}.hero .t>*:nth-child(7){animation-delay:.4s}
+.exp{animation:up 1.1s .25s var(--ease) both}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+
+@media(max-width:900px){.list.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+ .hero,.two,.jobs{grid-template-columns:minmax(0,1fr)}
+ .exp{order:-1;text-align:start}
+ nav.top b{display:none}
+ .tl>div{grid-template-columns:minmax(0,1fr) 78px;gap:14px}
+ .tl .yr{width:78px;font-size:13.5px}
+ .tl::before,.tl::after{left:38px}
+ .boxes{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .boxes div{padding:18px}
+}
+/* ---------- works without JavaScript (iPhone file preview) ---------- */
+@supports (animation-timeline:view()){
+ html:not(.js) :is(.hd,.ttl,.q,.txt,.mk,.call,.list>div,.jobs>div,.tl>div,.boxes div,.shots,.contact .box,.chips span,.job .head){animation:sdr linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+ html:not(.js) .prog{animation:sdp linear both;animation-timeline:scroll(root)}
+}
+@keyframes sdr{from{opacity:0;transform:translateY(40px)}}
+@keyframes sdp{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+html:not(.js) .exp b::after{transform:scaleX(1)}
+html:not(.js) .split .bar i:first-child{width:74.81%}
+html:not(.js) .split .bar i+i{width:25.19%}
+html:not(.js) .tl::after{transform:scaleY(1)}
+html:not(.js) .tl .yr{background:var(--ink)}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.exp b::after{transform:scaleX(1)}.split .bar i:first-child{width:74.81%}.split .bar i+i{width:25.19%}.tl::after{transform:scaleY(1)}}
+@page{size:A4;margin:12mm}
+@media print{nav.top,body::before{display:none!important}*{animation:none!important;transition:none!important}.rv{opacity:1!important;transform:none!important}.exp b::after{transform:scaleX(1)}.split .bar i:first-child{width:74.81%}.split .bar i+i{width:25.19%}.tl::after{display:none}.band{padding-block:16pt}section{break-before:page}section:first-of-type{break-before:auto}.hd,h2,h3,h4,.mk{break-after:avoid}.list>div,.jobs>div,.tl>div,.boxes,.call,.contact .box{break-inside:avoid}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+
+<script>document.documentElement.classList.add("js")</script>
+
+<div dir="rtl" lang="ar">
+<div class="strip" aria-hidden="true"></div>
+<nav class="top" aria-label="أقسام الصفحة"><div class="wrap">
+ <b>منال الجعفري</b>
+ <div class="links"><span class="pill" aria-hidden="true"></span>
+  <a href="#about">نبذة</a><a href="#manage">إدارة العمل</a><a href="#exp">الخبرات</a><a href="#path">المسار</a><a href="#campaigns">الحملات</a><a href="#content">المحتوى</a><a href="#stores">المتاجر</a><a href="#contact">تواصل</a>
+ </div>
+ <a class="wa" href="https://wa.me/966509223025" target="_blank" rel="noopener">واتساب</a>
+</div><i class="prog" aria-hidden="true"></i></nav>
+
+<main>
+<section class="band" id="top" style="padding-top:0"><div class="wrap hero">
+ <div class="t">
+  <p class="lab"><span>الملف المهني</span><em>01</em></p>
+  <div class="yb" aria-hidden="true"></div>
+  <h1>منال الجعفري</h1>
+  <p class="role">إدارة التسويق الرقمي<br>والمتاجر الإلكترونية</p>
+  <p class="sub">المحتوى والحملات وإدارة قنوات البيع</p>
+  <p class="base">أكثر من عشر سنوات من الخبرة المهنية</p>
+  <p class="meta"><span>الرياض، المملكة العربية السعودية</span><b>0509223025</b></p>
+ </div>
+ <div class="exp" id="exp10"><b>10+</b><span>سنوات خبرة</span></div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap">
+ <div class="hd"><b>منال الجعفري</b><span>نبذة مهنية<em>02</em></span></div>
+ <h2 class="ttl">من المحتوى إلى إدارة التسويق</h2>
+ <p class="q">كيف تُربط قرارات التسويق بتجربة العميل؟</p>
+ <div class="two" style="margin-top:28px">
+  <div>
+   <p class="txt" style="font-size:18.5px">بدأت رحلتي في صناعة المحتوى عام ٢٠٠٩، ثم انتقلت إلى إدارة حسابات التواصل الاجتماعي والحملات، وتخصصت في تطوير المتاجر الإلكترونية وتسويقها.</p>
+   <p class="call">أجمع بين كتابة الرسالة التسويقية، وإدارة تنفيذها، وقياس أثرها على سلوك العميل.</p>
+  </div>
+  <div>
+   <h3 class="mk" style="margin-top:0">كيف أقرأ النتائج؟</h3>
+   <p class="txt">إذا جذب المقطع زيارات للمتجر ولم تكتمل الطلبات، أراجع الرسالة التي قرأها العميل، وأتتبّع خطواته من الرابط إلى صفحة المنتج والسلة والدفع.</p>
+   <h3 class="mk">خلفيتي الأكاديمية</h3>
+   <p class="txt">بكالوريوس إعلام، تخصص صحافة، ودبلوم تسويق إلكتروني.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" id="manage"><div class="wrap">
+ <div class="hd"><b>منال الجعفري</b><span>إدارة المشاريع<em>03</em></span></div>
+ <h2 class="ttl">إدارة التسويق الرقمي</h2>
+ <p class="q">المحتوى والحملات والمتاجر الإلكترونية</p>
+ <h3 class="mk" style="margin-top:40px">كيف أدير العمل التسويقي؟</h3>
+ <p class="txt">أبدأ بتحديد هدف المشروع، ثم أوزّع المهام على الفريق وأتابع التنفيذ من أول فكرة حتى قياس النتائج.</p>
+ <div class="list cards">
+  <div><span class="num">01</span><h4>التخطيط التسويقي</h4><p>أحدّد الجمهور والقنوات وأضع خطة للمحتوى والحملات.</p></div>
+  <div><span class="num">02</span><h4>تنسيق الفريق</h4><p>أحدّد مسؤولية كل فرد وأراجع المحتوى قبل النشر.</p></div>
+  <div><span class="num">03</span><h4>متابعة الأداء</h4><p>أقارن التفاعل وزيارات المتجر بالطلبات وأعدّل الخطة.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="exp"><div class="wrap">
+ <div class="hd"><b>منال الجعفري</b><span>خبرة تشغيلية<em>04</em></span></div>
+ <div class="job" style="border:0;margin-top:0;padding-top:0">
+  <div class="head"><h3>منار للقطنيات</h3><span class="when">نوفمبر ٢٠٢٥ إلى نوفمبر ٢٠٢٦</span></div>
+  <p class="role">إدارة الحسابات وخدمة العملاء</p>
+  <h4 class="mk">من سؤال العميل إلى عرض المنتج</h4>
+  <p class="txt">جمعت بين التواصل المباشر مع العملاء وتجهيز المنتجات للعرض في المتجر وتصويرها لحسابات التواصل.</p>
+  <div class="list">
+   <div><h4>خدمة العملاء</h4><span class="num">01</span><p>تابعت استفسارات واتساب والطلبات، ووضّحت للعملاء تفاصيل العروض وآلية الاستبدال والاسترجاع.</p></div>
+   <div><h4>تغطيات المتجر</h4><span class="num">02</span><p>صوّرت المنتجات داخل المتجر، وتابعت أفكار تيك توك الرائجة لاختيار ما يناسب المنتجات والجمهور.</p></div>
+   <div><h4>تنسيق المحتوى والنشر</h4><span class="num">03</span><p>أدرت حسابَي إنستغرام وتيك توك، ونسّقت مع صنّاع المحتوى، ورفعت المنتجات على المتجر الإلكتروني.</p></div>
+  </div>
+ </div>
+
+ <div class="hd" style="margin-top:80px"><b>منال الجعفري</b><span>خبرات وظيفية<em>05</em></span></div>
+ <h2 class="ttl">إدارة الحسابات ومنصات البيع</h2>
+ <p class="q" style="margin-bottom:28px">مسؤولياتي في التسويق والتنسيق مع العملاء</p>
+ <div class="jobs">
+  <div><h4>شركة خالد درع الدرع وشريكه المحدودة</h4><p class="r">أخصائية تسويق إلكتروني</p><p class="w">أبريل ٢٠٢٥ إلى أغسطس ٢٠٢٥</p><p class="d">أشرفت على المحتوى والتصاميم وخطة النشر للحسابات، ونسّقت جلسات التصوير مع صانعات المحتوى وتابعت تسليم المواد. كما تابعت المنتجات والطلبات وربط الخدمات على نون وأمازون وسلة.</p></div>
+  <div><h4>شركة فذ للتسويق الرقمي</h4><p class="r">مديرة حسابات التواصل الاجتماعي</p><p class="w">يونيو ٢٠٢٤ إلى مارس ٢٠٢٥</p><p class="d">أدرت حسابات عملاء من قطاعات مختلفة، وتابعت معهم الملاحظات وقدّمت توصيات لمعالجتها. أعددت تقارير الأداء الشهرية وحلّلت نتائج الحملات الإعلانية.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="path"><div class="wrap">
+ <div class="hd"><b>منال الجعفري</b><span>المسار المهني<em>06</em></span></div>
+ <h2 class="ttl">محطات من مسيرتي</h2>
+ <p class="q" style="margin-bottom:30px">من إدارة قنوات البيع إلى بداياتي في كتابة المحتوى</p>
+ <div class="tl" id="tl">
+  <div><span class="yr">2020</span><h4>إدارة متاجر مستقلة</h4><p>أنشأت متاجر على سلة وربطت النطاق والدفع والشحن وأدوات التتبّع، وتابعت الطلبات حتى التسليم.</p></div>
+  <div><span class="yr">2019</span><h4>إدارة حسابات نون</h4><p>فتحت حسابات تجارية وحدّثت بيانات المنتجات، وتابعت الطلبات والمرتجعات بالتنسيق مع نون إكسبرس.</p></div>
+  <div><span class="yr">2016</span><h4>إدارة حسابات التواصل</h4><p>بدأت بتخطيط المحتوى وجدولة النشر والتفاعل مع جمهور علامات في قطاعات العناية والتجميل والأثاث والهدايا.</p></div>
+  <div><span class="yr">2009 – 2011</span><h4>كتابة المحتوى الإعلامي</h4><p>كتبت محتوى تثقيفيًا مختصرًا للرسائل النصية ورسائل الوسائط المتعددة.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="campaigns"><div class="wrap">
+ <div class="hd"><b>منال الجعفري</b><span>إدارة الحملات<em>07</em></span></div>
+ <h2 class="ttl">نخلة الخليج للخدمات اللوجستية</h2>
+ <p class="q">تخطيط المحتوى واستقطاب العملاء المحتملين</p>
+ <div class="two" style="margin-top:28px">
+  <div>
+   <p class="txt">أعددت خطّتين للمحتوى تستهدفان أصحاب المتاجر، وتابعت أداء حملتين على ميتا لجمع بيانات المهتمين بالخدمة.</p>
+   <a class="shots" href="https://www.instagram.com/palmlogisticss/" target="_blank" rel="noopener"><img src="img/palm.jpg" alt="ثلاثة منشورات من حساب نخلة الخليج على إنستغرام"></a>
+  </div>
+  <div>
+   <h3 class="mk" style="margin-top:0">نتائج الحملتين في مدير إعلانات ميتا</h3>
+   <div class="boxes">
+    <div><b class="cnt">397</b><span>تسجيل اهتمام</span></div>
+    <div><b class="cnt">15.65</b><span>ريال لكل تسجيل</span></div>
+   </div>
+   <div class="split" id="split">
+    <div class="bar"><i>297</i><i>100</i></div>
+    <div class="lg"><span>الحملة الأولى</span><span>الحملة الثانية</span></div>
+   </div>
+   <p class="txt" style="margin-top:18px">سجّلت الحملة الأولى ٢٩٧ تسجيلاً والثانية ١٠٠. بلغ إجمالي الإنفاق الإعلاني ٦٬٢١١٫٥٩ ريال.</p>
+   <a class="more" href="https://www.instagram.com/palmlogisticss/" target="_blank" rel="noopener">عرض حساب إنستغرام <span>←</span></a>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" id="content"><div class="wrap">
+ <div class="hd"><b>منال الجعفري</b><span>إدارة المحتوى<em>08</em></span></div>
+ <h2 class="ttl">منصة ماروني</h2>
+ <p class="q">كيف أخاطب المتسوّقة وصاحبة المتجر؟</p>
+ <p class="txt" style="margin-top:20px">قسّمت محتوى المنصة حسب قرار كل جمهور. المتسوّقة تبحث عن عباية، والتاجرة تقيّم فرصة عرض منتجاتها.</p>
+ <div class="two">
+  <div><h3 class="mk">للمتسوّقة</h3><p class="txt">ركّزت على سهولة المقارنة واختيار العباية.</p><a class="shots" href="https://www.instagram.com/marony_store/" target="_blank" rel="noopener"><img src="img/marony-shop.jpg" alt="منشورات ماروني الموجهة للمتسوّقات"></a></div>
+  <div><h3 class="mk">لصاحبة المتجر</h3><p class="txt">شرحت فكرة الشراكة وكيف تبدأ التاجرة مع المنصة.</p><a class="shots" href="https://www.instagram.com/marony_store/" target="_blank" rel="noopener"><img src="img/marony-merch.jpg" alt="منشورات ماروني الموجهة لصاحبات المتاجر"></a></div>
+ </div>
+ <a class="more" href="https://www.instagram.com/marony_store/" target="_blank" rel="noopener">عرض حساب إنستغرام <span>←</span></a>
+</div></section>
+
+<section class="band" id="stores"><div class="wrap">
+ <div class="hd"><b>منال الجعفري</b><span>تطوير المتاجر<em>09</em></span></div>
+ <h2 class="ttl">قرارات من مشاريع المتاجر</h2>
+ <p class="q">كيف أحدّد أولوية التعديل؟</p>
+ <div class="list">
+  <div><h4>لافاندا للعبايات</h4><span class="num">01</span><p>اختبرت الإضافة للسلة بعد اختيار المقاس والتصميم. لم تنجح الإضافة إلا بعد كتابة ملاحظة، فأوصيت بجعل الحقل اختياريًا وإعادة الاختبار مع تركه فارغًا.</p></div>
+  <div><h4>حصون أوتو</h4><span class="num">02</span><p>كان التحقق من توافق القطعة مع السيارة صعبًا. أضفنا حقلًا إلزاميًا لرقم الهيكل ليتمكن الفريق من مراجعة التوافق قبل تنفيذ الطلب.</p></div>
+  <div><h4>رند للعناية</h4><span class="num">03</span><p>راجعت صور المنتجات وأوصافها وتكلفة الشحن. أعدنا ترتيب الواجهة وأبرزنا الباقات، ووضّحنا وزن الكريم وطريقة استخدامه قبل قرار الشراء.</p></div>
+ </div>
+ <p class="call">أراجع كل حقل إلزامي وأسأل كيف يخدم تنفيذ الطلب.</p>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+ <div class="hd"><b>منال الجعفري</b><span>التواصل المهني<em>10</em></span></div>
+ <h2 class="ttl">لنتواصل</h2>
+ <p class="q">إدارة التسويق الرقمي والمتاجر الإلكترونية</p>
+ <div class="two">
+  <div><h3 class="mk">مجالات العمل</h3><p class="txt">إدارة فرق التسويق وتنسيق مشاريع المتاجر الإلكترونية، وتخطيط المحتوى ومتابعة أداء الحملات الإعلانية.</p></div>
+  <div><h3 class="mk">منصات وأدوات</h3><p class="txt">سلة وزد لإدارة المتاجر، وأسانا لمتابعة المهام. ميتا وتيك توك لإدارة الحملات وقياس أدائها.</p>
+   <div class="chips"><span>سلة</span><span>زد</span><span>أسانا</span><span>ميتا</span><span>تيك توك</span></div></div>
+ </div>
+ <div class="box"><div><h3>منال الجعفري</h3><p>راسلني عبر واتساب</p></div><a href="https://wa.me/966509223025" target="_blank" rel="noopener">0509223025</a></div>
+ <p class="loc">الرياض، المملكة العربية السعودية</p>
+</div></section>
+</main>
+<footer class="band"><b>منال الجعفري</b><a href="../">ملف الأعمال</a></footer>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=$('nav.top'),pill=$('.pill'),links=$$('.links a'),tl=$('#tl');
+const movePill=()=>{const a=$('.links a.on');if(!a){pill.style.opacity=0;return}const L=a.parentElement;pill.style.opacity=1;pill.style.width=a.offsetWidth+'px';pill.style.transform=`translateX(${a.offsetLeft+a.offsetWidth-L.clientWidth}px)`;if(L.scrollWidth>L.clientWidth)a.scrollIntoView({block:'nearest',inline:'center',behavior:RM?'auto':'smooth'})};
+const navObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));movePill()}}),{rootMargin:'-40% 0px -55% 0px'});
+$$('main section[id]').forEach(s=>navObs.observe(s));
+addEventListener('resize',movePill);
+let tk=false;
+const onS=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;nav.style.setProperty('--sp',h>0?(y/h).toFixed(4):0);nav.classList.toggle('sc',y>10);
+ const r=tl.getBoundingClientRect(),mid=innerHeight*.6,p=Math.max(0,Math.min(1,(mid-r.top)/r.height));tl.style.setProperty('--tp',RM?1:p.toFixed(3));
+ [...tl.children].forEach(d=>d.classList.toggle('lit',d.getBoundingClientRect().top<mid));tk=false};
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});onS();
+
+const count=el=>{const raw=el.textContent.trim(),m=raw.match(/^([\d,]+(?:\.\d+)?)(\+?)$/);if(!m)return;const v=parseFloat(m[1].replace(/,/g,'')),dec=(m[1].split('.')[1]||'').length,t0=performance.now(),D=1500;const f=t=>{const k=Math.min(1,(t-t0)/D),e=1-Math.pow(2,-10*k),n=k<1?v*e:v;el.textContent=n.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+m[2];if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');obs.unobserve(el);if(!RM&&(el.id==='exp10'||el.classList.contains('boxes')))el.querySelectorAll('b').forEach(count)}),{threshold:.25,rootMargin:'0px 0px -6% 0px'});
+[$('#exp10'),$('#split'),$('.boxes')].forEach(e=>obs.observe(e));
+if(!RM){
+ const groups=['.list>div','.jobs>div','.tl>div','.boxes div','.chips span'];
+ const single=['main h2','.hd','.q','.txt','.mk','.call','.shots','.more','.contact .box','.job .head','.job>.role','.loc'];
+ const L=new Set();single.forEach(q=>$$(q).forEach(e=>{if(!e.closest('.hero'))L.add(e)}));
+ groups.forEach(q=>{const m=new Map();$$(q).forEach(e=>{const p=e.parentElement,i=m.get(p)||0;m.set(p,i+1);e.style.setProperty('--d',(i*.08)+'s');L.add(e)})});
+ L.forEach(e=>{e.classList.add('rv');obs.observe(e)});
+}
+}
+</script>
+
+</body>
+</html>
